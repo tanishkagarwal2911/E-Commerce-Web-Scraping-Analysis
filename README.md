@@ -1,5 +1,7 @@
 # E-Commerce Web Scraping and Price Analysis
 
+![Dashboard](dashboard.png)
+
 ## Project Overview
 This project focuses on collecting, cleaning, analyzing, and visualizing book price data using Python, MySQL, and Power BI.
 
