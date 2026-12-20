@@ -33,7 +33,7 @@ Data was collected from BooksToScrape, a practice website designed for web scrap
 - Minimum book price: £10.00
 - Maximum book price: £59.99
 - Rating-wise average price analysis
-- Book availability analysis
+- Availability check (all 1,000 books in stock)
 - Price distribution and outlier detection
 
 ## Dashboard Features
