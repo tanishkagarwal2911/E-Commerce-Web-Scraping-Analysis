@@ -50,7 +50,7 @@ Data was collected from BooksToScrape, a practice website designed for web scrap
 ## Project Files
 - `ecommerce_price_analysis.ipynb` – Python analysis and web scraping.
 - `cleaned_books_data.csv` – Cleaned dataset.
-- `Ecommerce_Book_Price_Analysis.pbix` – Power BI dashboard.
+- `E-Commerce Book Price Analysis Dashboard.pbix` – Power BI dashboard.
 
 ## Learning Outcomes
 - Web scraping using Python
